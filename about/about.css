@@ -1,0 +1,79 @@
+
+.about-hero {
+    padding: 100px 8% 60px;
+    text-align: center;
+    background: linear-gradient(135deg, #0f172a, #312e81);
+}
+
+.about-subtitle {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 span {
+    color: #a78bfa;
+}
+
+.about-intro {
+    color: #cbd5e1;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.about-details {
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-description h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #a78bfa;
+}
+
+.about-description p {
+    color: #cbd5e1;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.personal-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.detail-card {
+    background: #1e293b;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.detail-card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+.detail-card h3 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.detail-card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
